@@ -1,0 +1,7 @@
+{
+  "source": ["aws.glue"],
+  "detail-type": ["Glue Job State Change"],
+  "detail": {
+    "jobName": ["s3-glue-s3"]
+  }
+}

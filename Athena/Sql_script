@@ -1,0 +1,4 @@
+SELECT *
+FROM "AwsDataCatalog"."project2_etl_s3_glue_s3"."load"
+WHERE "Name" = 'mahdavi'
+LIMIT 10;
